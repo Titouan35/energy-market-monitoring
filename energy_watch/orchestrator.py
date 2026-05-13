@@ -5,6 +5,7 @@ from typing import List
 
 from energy_watch.collectors.apec_collector import APECCollector
 from energy_watch.collectors.base import CollectorResult
+from energy_watch.collectors.career_opportunities_collector import CareerOpportunitiesCollector
 from energy_watch.collectors.company_careers_collector import CompanyCareersCollector
 from energy_watch.collectors.indeed_collector import IndeedCollector
 from energy_watch.collectors.mock_data import generate_mock_signals
@@ -107,10 +108,10 @@ class EnergyWatchOrchestrator:
 
         collectors = [
             RSSCollector(self.config, self.dry_run),
+            CareerOpportunitiesCollector(self.config, self.dry_run),
             IndeedCollector(self.config, self.dry_run),
             WTJCollector(self.config, self.dry_run),
             APECCollector(self.config, self.dry_run),
-            CompanyCareersCollector(self.config, self.dry_run),
         ]
 
         for collector in collectors:
