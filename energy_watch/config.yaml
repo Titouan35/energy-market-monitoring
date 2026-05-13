@@ -1,0 +1,346 @@
+# ============================================================
+# Energy Market Watch - Configuration
+# ============================================================
+
+# --- Mots-clés de recherche ---
+keywords:
+  primary:
+    - BESS
+    - "battery energy storage"
+    - "stockage stationnaire"
+    - "stockage énergie"
+    - "stockage d'énergie"
+    - flexibilité
+    - "demand response"
+    - effacement
+    - agrégation
+    - agrégateur
+    - aggregator
+    - "virtual power plant"
+    - VPP
+    - "trading énergie"
+    - "energy trading"
+    - intraday
+    - aFRR
+    - FCR
+    - mFRR
+    - "capacity market"
+    - "marché de capacité"
+    - datacenter
+    - "data center"
+    - "AI infrastructure"
+    - "grid connection"
+    - raccordement
+    - HTA
+    - "poste source"
+    - "power electronics"
+    - EMS
+    - SCADA
+    - "revenue optimization"
+    - "asset optimization"
+    - "route-to-market"
+    - PPA
+    - autoconsommation
+    - "energy management"
+
+  sector_map:
+    BESS:
+      - BESS
+      - "battery energy storage"
+      - "stockage stationnaire"
+      - "stockage énergie"
+      - "stockage d'énergie"
+      - batterie
+    Flexibilité:
+      - flexibilité
+      - "demand response"
+      - effacement
+      - FCR
+      - aFRR
+      - mFRR
+    Agrégation:
+      - agrégation
+      - agrégateur
+      - aggregator
+      - "virtual power plant"
+      - VPP
+    Trading:
+      - "trading énergie"
+      - "energy trading"
+      - intraday
+      - spot
+      - "capacity market"
+      - "marché de capacité"
+      - "asset optimization"
+      - "revenue optimization"
+      - "route-to-market"
+    Datacenter:
+      - datacenter
+      - "data center"
+      - "AI infrastructure"
+      - "grid connection"
+      - raccordement
+      - HTA
+
+  seniority:
+    senior:
+      - senior
+      - lead
+      - principal
+      - directeur
+      - director
+      - head
+      - manager
+      - chief
+      - vp
+      - "vice president"
+      - responsable
+      - expert
+    junior:
+      - junior
+      - stagiaire
+      - intern
+      - alternant
+      - apprenti
+      - graduate
+    mid:
+      - ingénieur
+      - engineer
+      - analyst
+      - analyste
+      - consultant
+      - chargé
+
+  career_roles:
+    - "business development"
+    - "développement commercial"
+    - sales
+    - commercial
+    - product
+    - strategy
+    - stratégie
+    - origination
+    - trading
+    - "asset management"
+    - "project development"
+    - "project manager"
+    - "chef de projet"
+    - "project director"
+    - "business analyst"
+
+  signal_patterns:
+    recruitment:
+      - "on recrute"
+      - "we are hiring"
+      - "we're hiring"
+      - "join our team"
+      - "rejoignez notre équipe"
+      - "nous recrutons"
+      - "poste ouvert"
+      - "job opening"
+      - offre emploi
+    funding:
+      - "levée de fonds"
+      - "série A"
+      - "série B"
+      - "serie A"
+      - "serie B"
+      - "tour de table"
+      - financement
+      - "raise"
+      - "funding round"
+      - "investment round"
+    expansion:
+      - "ouverture de bureau"
+      - "new office"
+      - "expansion"
+      - "se développe"
+      - "croissance"
+      - "scale-up"
+      - "renforcement d'équipe"
+      - "structuration"
+      - "lancement"
+      - "launch"
+    partnership:
+      - partenariat
+      - partnership
+      - accord
+      - "joint venture"
+      - collaboration
+      - acquisition
+      - "rachat"
+      - fusion
+      - merger
+
+# --- Localisations prioritaires ---
+locations:
+  priority:
+    - Lyon
+    - Villeurbanne
+    - Paris
+    - "Île-de-France"
+    - "Ile-de-France"
+    - "La Défense"
+    - "La Defense"
+    - "Boulogne-Billancourt"
+    - Courbevoie
+    - Nanterre
+    - "Saint-Denis"
+  secondary:
+    - Grenoble
+    - Chambéry
+    - Chambery
+    - "Auvergne-Rhône-Alpes"
+    - "Auvergne-Rhone-Alpes"
+    - France
+
+# --- Sources de collecte ---
+sources:
+  rss_feeds:
+    enabled: true
+    feeds:
+      - name: "Google News - BESS France"
+        url: "https://news.google.com/rss/search?q=BESS+stockage+énergie+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Google News - Flexibilité énergie"
+        url: "https://news.google.com/rss/search?q=flexibilité+énergie+agrégation+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Google News - Trading énergie France"
+        url: "https://news.google.com/rss/search?q=trading+énergie+VPP+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Google News - Datacenter énergie France"
+        url: "https://news.google.com/rss/search?q=datacenter+infrastructure+énergie+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Google News - BESS battery storage France"
+        url: "https://news.google.com/rss/search?q=battery+storage+BESS+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Google News - Levée fonds énergie France"
+        url: "https://news.google.com/rss/search?q=levée+fonds+startup+énergie+France&hl=fr&gl=FR&ceid=FR:fr"
+      - name: "Enerzine"
+        url: "https://www.enerzine.com/feed"
+      - name: "PV Tech"
+        url: "https://www.pv-tech.org/feed/"
+      - name: "Energy Storage News"
+        url: "https://www.energy-storage.news/feed/"
+      - name: "Recharge News"
+        url: "https://www.rechargenews.com/rss"
+
+  indeed:
+    enabled: true
+    base_url: "https://fr.indeed.com/jobs"
+    queries:
+      - "BESS ingénieur"
+      - "stockage énergie"
+      - "flexibilité énergie"
+      - "agrégation énergie"
+      - "energy trading"
+      - "virtual power plant"
+      - "datacenter raccordement"
+      - "demand response"
+    locations:
+      - "Lyon, Auvergne-Rhône-Alpes"
+      - "Paris, Île-de-France"
+    delay_between_requests: 3
+
+  welcome_to_jungle:
+    enabled: true
+    base_url: "https://www.welcometothejungle.com/fr/jobs"
+    queries:
+      - "BESS"
+      - "stockage énergie"
+      - "flexibilité"
+      - "energy trading"
+      - "datacenter"
+      - "agrégation"
+      - "demand response"
+    locations:
+      - "Lyon"
+      - "Paris"
+    delay_between_requests: 3
+
+  apec:
+    enabled: true
+    api_url: "https://www.apec.fr/cms/webservices/rechercheApec/query"
+    queries:
+      - "BESS stockage"
+      - "flexibilité énergie"
+      - "energy trading"
+      - "virtual power plant"
+      - "datacenter énergie"
+    delay_between_requests: 2
+
+  company_careers:
+    enabled: true
+    companies:
+      - name: "RTE"
+        careers_url: "https://www.rte-france.com/carrieres"
+        keywords: ["BESS", "flexibilité", "trading", "datacenter"]
+      - name: "Engie"
+        careers_url: "https://jobs.engie.com/fr/"
+        keywords: ["storage", "flexibility", "trading", "aggregation"]
+      - name: "EDF"
+        careers_url: "https://recrutement.edf.com/fr/"
+        keywords: ["BESS", "flexibilité", "trading"]
+      - name: "TotalEnergies"
+        careers_url: "https://careers.totalenergies.com/fr/"
+        keywords: ["storage", "flexibility", "trading", "BESS"]
+      - name: "Voltalia"
+        careers_url: "https://voltalia.com/fr/carrieres"
+        keywords: ["BESS", "stockage", "flexibilité"]
+      - name: "Neoen"
+        careers_url: "https://neoen.com/fr/carrieres"
+        keywords: ["BESS", "battery", "storage"]
+      - name: "Grenoble Alpes Métropole Énergie"
+        careers_url: ""
+        keywords: ["BESS", "flexibilité"]
+    delay_between_requests: 4
+
+# --- Scoring ---
+scoring:
+  weights:
+    career_opportunity: 0.45
+    recruitment_intensity: 0.25
+    market_signal: 0.30
+
+  career_opportunity:
+    location_priority_bonus: 2
+    location_secondary_bonus: 1
+    senior_role_bonus: 2
+    career_role_bonus: 2
+    growing_company_bonus: 1.5
+    bess_sector_bonus: 1
+    flexibility_sector_bonus: 1
+    trading_sector_bonus: 1
+    datacenter_sector_bonus: 0.5
+
+  recruitment_intensity:
+    multi_offer_same_company_bonus: 3
+    scale_up_mention_bonus: 2
+    simultaneous_profiles_bonus: 2
+    team_structuring_bonus: 2
+
+  market_signal:
+    new_bess_activity_bonus: 3
+    funding_round_bonus: 3
+    office_opening_bonus: 2
+    strategic_partnership_bonus: 2
+    french_market_entry_bonus: 3
+    datacenter_launch_bonus: 2
+    specialist_job_multi_bonus: 2
+
+# --- Stockage ---
+storage:
+  db_path: "data/energy_watch.db"
+  csv_export_path: "data/raw_signals.csv"
+
+# --- Export Excel ---
+export:
+  output_dir: "output"
+  filename_prefix: "energy_watch_report"
+  top_n_opportunities: 10
+  top_n_market_signals: 10
+  top_n_companies: 15
+
+# --- Général ---
+general:
+  log_level: "INFO"
+  log_file: "logs/energy_watch.log"
+  dry_run: false
+  max_results_per_source: 50
+  request_timeout: 15
+  user_agent: "Mozilla/5.0 (compatible; EnergyWatchBot/1.0; +research)"
