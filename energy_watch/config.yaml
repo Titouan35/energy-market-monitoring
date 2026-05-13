@@ -221,7 +221,7 @@ sources:
         url: "https://www.rechargenews.com/rss"
 
   indeed:
-    enabled: true
+    enabled: false
     base_url: "https://fr.indeed.com/jobs"
     queries:
       - "BESS ingénieur"
@@ -238,7 +238,7 @@ sources:
     delay_between_requests: 3
 
   welcome_to_jungle:
-    enabled: true
+    enabled: false
     base_url: "https://www.welcometothejungle.com/fr/jobs"
     queries:
       - "BESS"
@@ -254,7 +254,7 @@ sources:
     delay_between_requests: 3
 
   apec:
-    enabled: true
+    enabled: false
     api_url: "https://www.apec.fr/cms/webservices/rechercheApec/query"
     queries:
       - "BESS stockage"
@@ -265,7 +265,7 @@ sources:
     delay_between_requests: 2
 
   company_careers:
-    enabled: true
+    enabled: false
     companies:
       - name: "RTE"
         careers_url: "https://www.rte-france.com/carrieres"
@@ -289,6 +289,32 @@ sources:
         careers_url: ""
         keywords: ["BESS", "flexibilité"]
     delay_between_requests: 4
+
+  career_opportunities:
+    enabled: true
+    companies:
+      - name: "RTE"
+        careers_url: "https://www.rte-france.com/carrieres"
+        keywords: ["BESS", "flexibilité", "trading", "datacenter"]
+      - name: "Engie"
+        careers_url: "https://jobs.engie.com/fr/"
+        keywords: ["storage", "flexibility", "trading", "aggregation"]
+      - name: "EDF"
+        careers_url: "https://recrutement.edf.com/fr/"
+        keywords: ["BESS", "flexibilité", "trading"]
+      - name: "TotalEnergies"
+        careers_url: "https://careers.totalenergies.com/fr/"
+        keywords: ["storage", "flexibility", "trading", "BESS"]
+      - name: "Voltalia"
+        careers_url: "https://voltalia.com/fr/carrieres"
+        keywords: ["BESS", "stockage", "flexibilité"]
+      - name: "Neoen"
+        careers_url: "https://neoen.com/fr/carrieres"
+        keywords: ["BESS", "battery", "storage"]
+      - name: "Grenoble Alpes Métropole Énergie"
+        careers_url: "https://www.grenoble-alpes-metropole.fr/"
+        keywords: ["BESS", "flexibilité"]
+    delay_between_requests: 3
 
 # --- Scoring ---
 scoring:
